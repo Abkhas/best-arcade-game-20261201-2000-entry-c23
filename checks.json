@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "name": "authorship",
+      "result": "PASS",
+      "detail": "main.ts sha 2016fc38 (starter a49a31dd...), 73 authored lines of 102"
+    },
+    {
+      "name": "dossier",
+      "result": "PASS",
+      "detail": "dossier 587150 B sha 8f07e806 byte-identical, mode 0o644, schema makefun/dossier/v1, 4 images, shas match"
+    },
+    {
+      "name": "game_files",
+      "result": "PASS",
+      "detail": "game/ 13 entries, 58784 B, index.html 579 B"
+    },
+    {
+      "name": "hud",
+      "result": "PASS",
+      "detail": "score top, lives corner, wave number, game over final score, timer"
+    },
+    {
+      "name": "no_network",
+      "result": "PASS",
+      "detail": "no external refs"
+    },
+    {
+      "name": "references",
+      "result": "PASS",
+      "detail": "27 relative imports, 0 bare specifiers"
+    },
+    {
+      "name": "screenshots",
+      "result": "PASS",
+      "detail": "1-cover.jpg 1280x720 95896 B; 2-decision.jpg 1280x720 115846 B; 3-gameover.jpg 1280x720 85757 B; 4-moment.jpg 1280x720 96320 B"
+    },
+    {
+      "name": "sim",
+      "result": "PASS",
+      "detail": "159/159 assertions PASS"
+    }
+  ],
+  "summary": "8/8 PASS"
+}
